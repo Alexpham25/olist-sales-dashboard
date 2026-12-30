@@ -22,7 +22,8 @@ Delivery & Reviews
 ## Key findings
 - November 2017 was the strongest sales month: revenue reached R$987,765, about 52% higher than October’s R$648,248, consistent with Black Friday demand.
 - Health & Beauty led category revenue: it generated approximately R$1.23 million, ahead of Watches & Gifts at about R$1.16 million and Bed & Bath Table at about R$1.02 million.
-- Delivery performance varies by state: Alagoas (AL) had the highest late-delivery rate at 23.99%, followed by Maranhão (MA) at 19.64%; the result is more reliable for states with larger order volumes, such as MA and Ceará.
+- Delivery performance varies by state: 8.1% of orders arrived late overall, rising to 23.9% in Alagoas (AL) and 19.7% in Maranhão (MA), states far from the São Paulo sellers.
+- Only 3.0% of customers bought more than once (2,801 of 93,358), so customer retention is a major opportunity.
 - Late delivery is associated with lower satisfaction: on-time orders averaged approximately 4.21/5 in review score, while late orders averaged approximately 2.55/5, a gap of about 1.66 points.
 ## Recommendations
 - Prepare for peak-demand periods: increase inventory, carrier capacity, and warehouse staffing before November and Black Friday, using November 2017 as a planning benchmark.
@@ -38,7 +39,7 @@ Excluded incomplete 2016 and 2018 periods and limited the monthly analysis to Ja
 ## How I used AI
 I wrote the SQL, pandas and Tableau calculations myself, using Claude as a tutor. To practise checking AI output, I asked GitHub Copilot to write the repeat-customer query independently and compared it with mine: both returned 3.0%. I also validated every join by checking row counts (e.g. 110,197 item rows before and after adding reviews).
 
-How to run
+## How to run
 Download the dataset from Kaggle into data/raw/
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
 Create a .env file in the project folder with MYSQL_PASSWORD=...
