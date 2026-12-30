@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+.venv/
+.env
+*.db
+*.hyper
+.DS_Store
+*.twbr
+.~*
